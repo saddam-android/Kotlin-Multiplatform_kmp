@@ -1,0 +1,21 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "device_id": 1,
+      "device_name": "android-mobile",
+      "device_display_ame": "",
+      "configs": {
+        "adConfig": "{\"frame\":{\"gam\":[{\"adunitid\":\"ca-app-pub-3940256099942544/6300978111\",\"adtype\":\"BANNER\",\"width\":\"320\",\"height\":\"60\"},{\"adunitid\":\"ca-app-pub-3940256099942544/6300978111\",\"adtype\":\"FULL_BANNER\",\"width\":\"320\",\"height\":\"60\"}]},\"fence\":{\"gam\":[{\"adunitid\":\"ca-app-pub-3940256099942544/6300978111\",\"adtype\":\"BANNER\",\"width\":\"320\",\"height\":\"60\"}]}}",
+        "Plan-to-key ": "I kindly Request please..",
+        "android-mobile": "android-mobile",
+        "no_of_cards": {
+          "16x9": 5.5,
+          "3x4": 6.6
+        }
+      }
+    }
+  ],
+  "request_id": "http://LogixCms-1616970263.ap-south-1.elb.amazonaws.com:7001/info/v1/configuration/1",
+  "status": "Success"
+}

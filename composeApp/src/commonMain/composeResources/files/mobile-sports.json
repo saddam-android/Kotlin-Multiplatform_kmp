@@ -1,0 +1,1908 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "id": 1,
+      "name": "popular_hindi_movies",
+      "displayName": "Popular Hindi Movies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 1,
+        "name": "masthead",
+        "displayName": "masthead"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 2,
+      "name": "training_videos",
+      "displayName": "Training Videos - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 3,
+      "name": "actors",
+      "displayName": "Actors - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 4,
+      "name": "classic_shows",
+      "displayName": "Classic Shows - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 5,
+      "name": "latest_english_movies",
+      "displayName": "Latest English Movies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 6,
+      "name": "latest_hindi_movies",
+      "displayName": "Latest Hindi Movies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 7,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 5,
+        "name": "portrait_numbered_3x4",
+        "displayName": "portrait_numbered_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 8,
+      "name": "morning_news",
+      "displayName": "Morning News - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 9,
+      "name": "speed_news",
+      "displayName": "Speed News - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 7,
+        "name": "landscape-bare-small",
+        "displayName": "landscape-bare-small"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 10,
+      "name": "hot_news",
+      "displayName": "Hot News - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 6,
+        "name": "landscape-normal-bare",
+        "displayName": "landscape-normal-bare"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 11,
+      "name": "latest_episode",
+      "displayName": "Latest Episode - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 12,
+      "name": "ultimated_blockbuster_movies",
+      "displayName": "Ultimated Blockbuster Movies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 13,
+      "name": "rayaan_collection",
+      "displayName": "Rayan Collection - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 6,
+        "name": "landscape-normal-bare",
+        "displayName": "landscape-normal-bare"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 14,
+      "name": "star_comedies",
+      "displayName": "Star Comedies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 7,
+        "name": "landscape-bare-small",
+        "displayName": "landscape-bare-small"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 15,
+      "name": "block_bluser_movies",
+      "displayName": "Block Buster Movies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 7,
+        "name": "landscape-bare-small",
+        "displayName": "landscape-bare-small"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 16,
+      "name": "ever_green_movies",
+      "displayName": "Ever Green Movies - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 17,
+      "name": "popular_show",
+      "displayName": "Popular Show - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 0,
+        "name": "",
+        "displayName": ""
+      },
+      "playlistType": {
+        "id": 0,
+        "name": "",
+        "displayName": ""
+      }
+    },
+    {
+      "id": 18,
+      "name": "tray-1",
+      "displayName": "tray-1 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 19,
+      "name": "tray-2",
+      "displayName": "tray-2 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 20,
+      "name": "tray-3",
+      "displayName": "tray-3 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 21,
+      "name": "tray-4",
+      "displayName": "tray-4 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 22,
+      "name": "tray-5",
+      "displayName": "tray-5 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 23,
+      "name": "tray-6",
+      "displayName": "tray-6 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 5,
+        "name": "portrait_numbered_3x4",
+        "displayName": "portrait_numbered_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 24,
+      "name": "tray-7",
+      "displayName": "tray-7 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 7,
+        "name": "landscape-bare-small",
+        "displayName": "landscape-bare-small"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 25,
+      "name": "tray-8",
+      "displayName": "tray-8 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 26,
+      "name": "tray-9",
+      "displayName": "tray-9 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 27,
+      "name": "tray-10",
+      "displayName": "tray-10 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 28,
+      "name": "tray-11",
+      "displayName": "tray-11 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 29,
+      "name": "tray-12",
+      "displayName": "tray-12 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 30,
+      "name": "tray-13",
+      "displayName": "tray-13 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 31,
+      "name": "tray-14",
+      "displayName": "tray-14 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 32,
+      "name": "tray-15",
+      "displayName": "tray-15 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 33,
+      "name": "tray-16",
+      "displayName": "tray-16 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 34,
+      "name": "tray-17",
+      "displayName": "tray-17 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 35,
+      "name": "tray-18",
+      "displayName": "tray-18 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 36,
+      "name": "tray-19",
+      "displayName": "tray-19 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 37,
+      "name": "tray-20",
+      "displayName": "tray-20 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 38,
+      "name": "tray-21",
+      "displayName": "tray-21 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 39,
+      "name": "tray-22",
+      "displayName": "tray-22 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 40,
+      "name": "tray-23",
+      "displayName": "tray-23 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 41,
+      "name": "tray-24",
+      "displayName": "tray-24 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 42,
+      "name": "tray-25",
+      "displayName": "tray-25 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 43,
+      "name": "tray-26",
+      "displayName": "tray-26 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 44,
+      "name": "tray-27",
+      "displayName": "tray-27 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 45,
+      "name": "tray-28",
+      "displayName": "tray-28 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 46,
+      "name": "tray-29",
+      "displayName": "tray-29 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 47,
+      "name": "tray-30",
+      "displayName": "tray-30 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 48,
+      "name": "tray-31",
+      "displayName": "tray-31 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 49,
+      "name": "tray-32",
+      "displayName": "tray-32 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 50,
+      "name": "tray-33",
+      "displayName": "tray-33 - Sports",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    }
+  ],
+  "request_id": "http://LogixCms-1616970263.ap-south-1.elb.amazonaws.com:7001/carousel/v1/carousel/mobile-home?page=1&count=50",
+  "status": "Success",
+  "totalCount": 50
+}

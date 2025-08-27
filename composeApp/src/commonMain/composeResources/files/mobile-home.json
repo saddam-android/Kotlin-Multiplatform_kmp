@@ -1,0 +1,1984 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "id": 1,
+      "name": "hollywood_movies",
+      "displayName": "Hollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 1,
+        "name": "masthead",
+        "displayName": "masthead"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 2,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 3,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 4,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 100,
+      "name": "Ads",
+      "displayName": "Ads",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "gam",
+      "actionPath": "BANNER",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 1,
+        "name": "ads",
+        "displayName": "frame"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 5,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 6,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 7,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 8,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 9,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 10,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 11,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 12,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 13,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 14,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 15,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 16,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 17,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 18,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 19,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 20,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 21,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 22,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 106,
+      "name": "Ads",
+      "displayName": "Ads",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "gam",
+      "actionPath": "BANNER",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 1,
+        "name": "ads",
+        "displayName": "frame"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 23,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 24,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 25,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 26,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 27,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 28,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 29,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 30,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 31,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 32,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 33,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 34,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 35,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 36,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 37,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 38,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 39,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 40,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 41,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 42,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 43,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 44,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 45,
+      "name": "classic_movies",
+      "displayName": "Classic Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 46,
+      "name": "latest_movies",
+      "displayName": "Latest Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 47,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 48,
+      "name": "popular_shows",
+      "displayName": "Popular Shows",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 49,
+      "name": "award-winning",
+      "displayName": "Award Winning",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": true,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 1,
+        "name": "dynamic",
+        "displayName": "Dynamic"
+      }
+    },
+    {
+      "id": 50,
+      "name": "bollywood_movies",
+      "displayName": "Bollywood Movies",
+      "fromVersion": 1,
+      "toVersion": 10,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "hindi",
+          "displayName": "Hindi"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    }
+  ],
+  "request_id": "http://logixcms-1616970263.ap-south-1.elb.amazonaws.com:7001/carousel/v1/carousel/mobile-home?page=1&count=20&language=",
+  "status": "Success",
+  "totalCount": 7
+}

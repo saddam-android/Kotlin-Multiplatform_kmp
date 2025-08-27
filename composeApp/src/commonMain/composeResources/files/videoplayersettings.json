@@ -1,0 +1,124 @@
+{
+  "vod_settings": {
+    "video_playback_settings": [
+      {
+        "id": "subtitles",
+        "title": "Subtitles"
+      },
+      {
+        "id": "language",
+        "title": "Language"
+      },
+      {
+        "id": "quality",
+        "title": "Quality"
+      },
+      {
+        "id": "speed",
+        "title": "Speed"
+      }
+    ],
+    "video_quality": [
+      {
+        "id": "auto",
+        "quality": "Auto",
+        "height_from": 100,
+        "height_to": 2200
+      },
+      {
+        "id": "4k",
+        "quality": "4K",
+        "height_from": 2101,
+        "height_to": 2200
+      },
+      {
+        "id": "high",
+        "quality": "High",
+        "height_from": 1001,
+        "height_to": 2100
+      },
+      {
+        "id": "medium",
+        "quality": "Medium",
+        "height_from": 301,
+        "height_to": 1000
+      },
+      {
+        "id": "low",
+        "quality": "Low",
+        "height_from": 100,
+        "height_to": 300
+      }
+    ],
+    "video_playback_speed": [
+      {
+        "title": "0.5x",
+        "speed": 0.5
+      },
+      {
+        "title": "0.75x",
+        "speed": 0.75
+      },
+      {
+        "title": "Normal",
+        "speed": 1
+      },
+      {
+        "title": "1.25x",
+        "speed": 1.25
+      },
+      {
+        "title": "1.5x",
+        "speed": 1.5
+      },
+      {
+        "title": "2x",
+        "speed": 2
+      }
+    ]
+  },
+  "live_settings": {
+    "video_playback_settings": [
+      {
+        "id": "language",
+        "title": "Language"
+      },
+      {
+        "id": "quality",
+        "title": "Quality"
+      }
+    ],
+    "video_quality": [
+      {
+        "id": "auto",
+        "quality": "Auto",
+        "height_from": 100,
+        "height_to": 2200
+      },
+      {
+        "id": "4k",
+        "quality": "4K",
+        "height_from": 2101,
+        "height_to": 2200
+      },
+      {
+        "id": "high",
+        "quality": "High",
+        "height_from": 1001,
+        "height_to": 2100
+      },
+      {
+        "id": "medium",
+        "quality": "Medium",
+        "height_from": 301,
+        "height_to": 1000
+      },
+      {
+        "id": "low",
+        "quality": "Low",
+        "height_from": 100,
+        "height_to": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "id": 1,
+      "name": "popular_hindi_movies",
+      "displayName": "Popular Hindi Movies",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 1,
+        "name": "masthead",
+        "displayName": "masthead"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 2,
+      "name": "training_videos",
+      "displayName": "Training Videos",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 3,
+      "name": "actors",
+      "displayName": "Actors",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 4,
+      "name": "classic_shows",
+      "displayName": "Classic Shows",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 5,
+      "name": "latest_english_movies",
+      "displayName": "Latest English Movies",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 6,
+      "name": "latest_hindi_movies",
+      "displayName": "Latest Hindi Movies",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 7,
+      "name": "top_10_movies",
+      "displayName": "Top 10 Movies",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 5,
+        "name": "portrait_numbered_3x4",
+        "displayName": "portrait_numbered_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 8,
+      "name": "morning_news",
+      "displayName": "Morning News",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 2,
+        "name": "landscape_16x9",
+        "displayName": "landscape_16x9"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 9,
+      "name": "speed_news",
+      "displayName": "Speed News",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 7,
+        "name": "landscape-bare-small",
+        "displayName": "landscape-bare-small"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 10,
+      "name": "hot_news",
+      "displayName": "Hot News",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 6,
+        "name": "landscape-normal-bare",
+        "displayName": "landscape-normal-bare"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    },
+    {
+      "id": 11,
+      "name": "latest_episode",
+      "displayName": "Latest Episode",
+      "fromVersion": 0,
+      "toVersion": 0,
+      "description": "",
+      "action": "",
+      "actionPath": "",
+      "active": false,
+      "resultCount": 0,
+      "order": 0,
+      "languages": [
+        {
+          "id": 0,
+          "name": "english",
+          "displayName": "English"
+        }
+      ],
+      "bgImageId": [
+        {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      ],
+      "carouselType": {
+        "id": 3,
+        "name": "portrait_3x4",
+        "displayName": "portrait_3x4"
+      },
+      "playlistType": {
+        "id": 2,
+        "name": "static",
+        "displayName": "Static"
+      }
+    }
+  ],
+  "request_id": "http://LogixCms-1616970263.ap-south-1.elb.amazonaws.com:7001/carousel/v1/carousel/mobile-home?page=1&count=50",
+  "status": "Success",
+  "totalCount": 50
+}

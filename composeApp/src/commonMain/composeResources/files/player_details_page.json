@@ -1,0 +1,223 @@
+{
+  "code": 200,
+  "data": {
+    "id": 9,
+    "contentId": "PeDI1gYLdg",
+    "title": "call me bae",
+    "tagline": "call me bae",
+    "description": "call me bae",
+    "OverView": "",
+    "duration": 1349,
+    "runtime": "1349",
+    "state": 0,
+    "isFree": false,
+    "contentType": {
+      "id": 3,
+      "name": "vod",
+      "displayName": "VOD"
+    },
+    "SubContentType": {
+      "id": 0,
+      "name": "",
+      "displayName": ""
+    },
+    "publishedType": {
+      "id": 0,
+      "name": "",
+      "createdAt": "0001-01-01T00:00:00Z"
+    },
+    "publishedDate": "28-12-2023",
+    "language": {
+      "id": 2,
+      "name": "english",
+      "displayName": "English"
+    },
+    "parentalRating": {
+      "id": 1,
+      "name": "General Audience ",
+      "shortName": "G",
+      "tagline": "anything",
+      "description": "Some material may be inappropriate for children under thirteen.",
+      "warningTitle": "Some material may be inappropriate for children under 13.",
+      "isKid": true,
+      "image": {
+        "type": "landscape_16x9",
+        "profile": "mobile",
+        "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/h_popular_hindi_movies/img1.png",
+        "layoutType": "LayoutType_636810414"
+      }
+    },
+    "rating": [
+      {
+        "providerName": "",
+        "providerDisplayName": "",
+        "rating": 0,
+        "ratingLimit": 0,
+        "type": ""
+      }
+    ],
+    "images": [
+      {
+        "id": 1,
+        "type": "landscape_16x9",
+        "profile": "mobile",
+        "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/h_popular_shows/img1.png",
+        "layoutType": "jpg"
+      }
+    ],
+    "releaseStatus": {
+      "releasedDate": "",
+      "OttReleasedDate": "",
+      "tvReleasedDate": "",
+      "budget": "",
+      "revenue": ""
+    },
+    "genre": [
+      {
+        "name": "",
+        "displayName": "",
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      }
+    ],
+    "productionHouse": [
+      {
+        "name": "",
+        "displayName": "",
+        "description": "",
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      }
+    ],
+    "studio": {
+      "name": "",
+      "displayName": ""
+    },
+    "displayTags": [
+      {
+        "name": "",
+        "displayName": "",
+        "carouselType": "",
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      }
+    ],
+    "deeplink": {
+      "name": "",
+      "link": ""
+    },
+    "partners": [
+      {
+        "name": "",
+        "displayName": "",
+        "description": "",
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      }
+    ],
+    "customParameters": [
+      {
+        "name": "",
+        "key": "",
+        "value": ""
+      }
+    ],
+    "seriesMeta": {
+      "index": 0,
+      "popularity": 0,
+      "episodeNumber": 0,
+      "parentContentId": "",
+      "subParentContentId": ""
+    },
+    "preview": [
+      {
+        "type": "",
+        "mimetype": "",
+        "carouselType": "",
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        },
+        "videoURL": {
+          "type": "",
+          "profile": "",
+          "drm_enabled": false,
+          "licenceUrl": "",
+          "contentUrl": "",
+          "protocol": "",
+          "encryptionType": "",
+          "qualityBitrate": null
+        }
+      }
+    ],
+    "cast": [
+      {
+        "name": "",
+        "displayName": "",
+        "gender": "",
+        "ordering": 0,
+        "popularity": 0,
+        "role": {
+          "name": "",
+          "displayName": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        },
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      }
+    ],
+    "altmeta": [
+      {
+        "title": "",
+        "tagline": "",
+        "description": "",
+        "overview": "",
+        "language": ""
+      }
+    ],
+    "keyword": [
+      {
+        "name": "",
+        "displayName": ""
+      }
+    ],
+    "country": {
+      "displayName": "",
+      "name": "",
+      "imageLink": "",
+      "shortName": "",
+      "phoneCode": "",
+      "active": 0,
+      "timezone": ""
+    }
+  },
+  "request_id": "http://LogixCms-1616970263.ap-south-1.elb.amazonaws.com:7001/content/v1/details/PeDI1gYLdg",
+  "status": "Success"
+}

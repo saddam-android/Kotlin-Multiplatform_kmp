@@ -1,0 +1,252 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "id": 6,
+      "menu_group_name": "android-mobile",
+      "menu_group_display_name": "Mobile",
+      "menu": [
+        {
+          "id": 8,
+          "name": "home",
+          "toVersion": 10,
+          "fromVersion": 5,
+          "displayType": {
+            "name": "bottom-menu",
+            "displayName": "bottom menu"
+          },
+          "navigationType": {
+            "name": "tab",
+            "displayName": "tab"
+          },
+          "details": {
+            "name": "home",
+            "displayName": "Home",
+            "contentUrl": "/api/mobile-home",
+            "typeId": 2,
+            "menuType": {
+              "id": 2,
+              "name": "home",
+              "displayName": "Home"
+            },
+            "key": "Home",
+            "data": "Home",
+            "primaryParameter": "mobile-home",
+            "secondaryParameter": "Secondary_Home",
+            "selectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/home-active.svg",
+            "unselectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/home.svg",
+            "focusImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon/home-active.png",
+            "ordering": 58
+          },
+          "subMenu": null
+        },
+        {
+          "id": 11,
+          "name": "listen",
+          "toVersion": 8,
+          "fromVersion": 1,
+          "displayType": {
+            "name": "bottom-menu",
+            "displayName": "bottom menu"
+          },
+          "navigationType": {
+            "name": "newPage",
+            "displayName": "newPage"
+          },
+          "details": {
+            "name": "listen",
+            "displayName": "Listen",
+            "contentUrl": "/api/mobile-listen",
+            "typeId": 5,
+            "menuType": {
+              "id": 5,
+              "name": "listen",
+              "displayName": "Listen"
+            },
+            "key": "Key_Listen",
+            "data": "Data_Listen",
+            "primaryParameter": "mobile-listen",
+            "secondaryParameter": "Secondary_Parameter_Listen",
+            "selectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/listen-active.svg",
+            "unselectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/listen.svg",
+            "focusImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon/listen-active.png",
+            "ordering": 58
+          },
+          "subMenu": null
+        },
+        {
+          "id": 12,
+          "name": "sports",
+          "toVersion": 4,
+          "fromVersion": 10,
+          "displayType": {
+            "name": "bottom-menu",
+            "displayName": "bottom menu"
+          },
+          "navigationType": {
+            "name": "newPage",
+            "displayName": "newPage"
+          },
+          "details": {
+            "name": "sports",
+            "displayName": "Sports",
+            "contentUrl": "/api/mobile-sports",
+            "typeId": 87,
+            "menuType": {
+              "id": 87,
+              "name": "genre_carousel",
+              "displayName": "Genre Carousel"
+            },
+            "key": "Sports_key",
+            "data": "carousel_data_Sports",
+            "primaryParameter": "mobile-sports",
+            "secondaryParameter": "carousel_secondary_param_Sports",
+            "selectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/sports-active.svg",
+            "unselectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/sports.svg",
+            "focusImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/sports.svg",
+            "ordering": 82
+          },
+          "subMenu": null
+        },
+        {
+          "id": 10,
+          "name": "watch",
+          "toVersion": 6,
+          "fromVersion": 5,
+          "displayType": {
+            "name": "bottom-menu",
+            "displayName": "bottom menu"
+          },
+          "navigationType": {
+            "name": "newPage",
+            "displayName": "newPage"
+          },
+          "details": {
+            "name": "watch",
+            "displayName": "Watch",
+            "contentUrl": "/api/mobile-watch",
+            "typeId": 3,
+            "menuType": {
+              "id": 3,
+              "name": "watch",
+              "displayName": "Watch"
+            },
+            "key": "Watch",
+            "data": "Watch",
+            "primaryParameter": "mobile-watch",
+            "secondaryParameter": "Secondary_Parameter_Watch",
+            "selectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/video-active.svg",
+            "unselectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/video.svg",
+            "focusImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon/video-active.png",
+            "ordering": 57
+          },
+          "subMenu": null
+        },
+        {
+          "id": 30,
+          "name": "more",
+          "toVersion": 1,
+          "fromVersion": 1,
+          "displayType": {
+            "name": "Name_722157929",
+            "displayName": "Display_Name_311409896"
+          },
+          "navigationType": {
+            "name": "newPage",
+            "displayName": "newPage"
+          },
+          "details": {
+            "name": "more",
+            "displayName": "More",
+            "contentUrl": "/api/mobile-more",
+            "typeId": 87,
+            "menuType": {
+              "id": 87,
+              "name": "genre_carousel",
+              "displayName": "Genre Carousel"
+            },
+            "key": "Key_761445962",
+            "data": "Data_22976327",
+            "primaryParameter": "mobile-more",
+            "secondaryParameter": "Secondary_Parameter_965216063",
+            "selectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/menu-active.svg",
+            "unselectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/menu.svg",
+            "focusImageLink": "Focus_Image_Link_5878984",
+            "ordering": 18
+          },
+          "subMenu": null
+        },
+        {
+          "id": 31,
+          "name": "logo",
+          "toVersion": 9,
+          "fromVersion": 7,
+          "displayType": {
+            "name": "top-menu",
+            "displayName": "top_menu"
+          },
+          "navigationType": {
+            "name": "newPage",
+            "displayName": "newPage"
+          },
+          "details": {
+            "name": "logo",
+            "displayName": "logo",
+            "contentUrl": "/api/mobile-logo",
+            "typeId": 87,
+            "menuType": {
+              "id": 87,
+              "name": "genre_carousel",
+              "displayName": "Genre Carousel"
+            },
+            "key": "Key_591271205",
+            "data": "Data_239166119",
+            "primaryParameter": "Primary_Parameter_257046833",
+            "secondaryParameter": "Secondary_Parameter_524295131",
+            "selectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/logo.svg",
+            "unselectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/logo.svg",
+            "focusImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/logo.svg",
+            "ordering": 71
+          },
+          "subMenu": null
+        },
+        {
+          "id": 32,
+          "name": "search",
+          "toVersion": 4,
+          "fromVersion": 4,
+          "displayType": {
+            "name": "top-menu",
+            "displayName": "top_menu"
+          },
+          "navigationType": {
+            "name": "newPage",
+            "displayName": "newPage"
+          },
+          "details": {
+            "name": "search",
+            "displayName": "Search",
+            "contentUrl": "/api/mobile-search",
+            "typeId": 87,
+            "menuType": {
+              "id": 87,
+              "name": "genre_carousel",
+              "displayName": "Genre Carousel"
+            },
+            "key": "Key_Kids",
+            "data": "Data_Kids",
+            "primaryParameter": "Carousel1",
+            "secondaryParameter": "Secondary_Parameter_Kids",
+            "selectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/search_icon.svg",
+            "unselectedImageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/image/icon-svg/search_icon.svg",
+            "focusImageLink": "https://18appstorage.blob.core.windows.net/18stg/assets/ctvapp/ChangeChannel_Hover@2x.png",
+            "ordering": 51
+          },
+          "subMenu": null
+        }
+      ]
+    }
+  ],
+  "request_id": "http://LogixCms-1616970263.ap-south-1.elb.amazonaws.com:7001/menu/v1/menu/android-mobile",
+  "status": "Success"
+}

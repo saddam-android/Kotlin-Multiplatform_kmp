@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<network-security-config xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="UnusedResources">
+    <base-config>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+    <debug-overrides>
+        <trust-anchors>
+            <certificates src="user" />
+        </trust-anchors>
+    </debug-overrides>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">LogixCmsProd-2099249738.ap-south-1.elb.amazonaws.com</domain>
+        <domain includeSubdomains="true">logixcms-1616970263.ap-south-1.elb.amazonaws.com</domain>
+        <domain includeSubdomains="true">LogixCmsDev-926923644.ap-south-1.elb.amazonaws.com</domain>
+    </domain-config>
+</network-security-config>

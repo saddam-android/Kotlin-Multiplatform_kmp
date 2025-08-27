@@ -1,0 +1,2550 @@
+{
+  "status": 200,
+  "message": "Success",
+  "totalCount": 11,
+  "data": [
+    {
+      "id": 9,
+      "contentId": "PeDI1gYLdg",
+      "title": "Call Me Bae",
+      "tagline": "call me bae",
+      "description": "Downsized from heiress to hustler, 'Bae' discovers her most valuable assets aren't her diamonds, but her street-smart style; broke, but refusing to be broken, she navigates the newsrooms of Mumbai and her better self while breaking news.",
+      "OverView": "",
+      "duration": 154,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 0,
+        "name": "",
+        "displayName": ""
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "28-12-2023",
+      "language": {
+        "id": 2,
+        "name": "english",
+        "displayName": "English"
+      },
+      "parentalRating": {
+        "id": 1,
+        "name": "General Audience ",
+        "shortName": "G",
+        "tagline": "anything",
+        "description": "Some material may be inappropriate for children under thirteen.",
+        "warningTitle": "Some material may be inappropriate for children under 13.",
+        "isKid": true,
+        "image": {
+          "type": "landscape_16x9",
+          "profile": "mobile",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/h_popular_hindi_movies/img1.png",
+          "layoutType": "LayoutType_636810414"
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "Mobile",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/PeDI1gYLdg/image/fdadc93632d8c76df386.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "mobile",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/h_popular_shows/p28122052_b_v13_aa.jpg",
+          "layoutType": "jpg"
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "name": "",
+          "displayName": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 96,
+      "contentId": "z127rxSTjG",
+      "title": "Bhool Chuck",
+      "tagline": "",
+      "description": "A hilarious tale of love, fate, and redemption unfolds.Ranjan, a small-town romantic boy from Banaras, lands a government job to marry Titli but forgets his vow ...",
+      "OverView": "",
+      "duration": 170,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 0,
+        "name": "",
+        "displayName": ""
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "05-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/z127rxSTjG/image/ccd383f356e890a62e3f.webp",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/z127rxSTjG/image/b8cc192f76f5bbf3a0f3.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 97,
+      "contentId": "xwIpzf6rBN",
+      "title": "Phule",
+      "tagline": "",
+      "description": "Phule is a 2025 Indian Hindi-language Biographical film directed by Anant Mahadevan and produced by Dancing Shiva Films Kingsmen Productions Films.",
+      "OverView": "",
+      "duration": 137,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 1,
+        "name": "shorts",
+        "displayName": "Shorts"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "05-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/xwIpzf6rBN/image/273048f7aa8ba9dcf15c.webp",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/xwIpzf6rBN/image/53cf088dc45f4b3853d1.jpeg",
+          "layoutType": ""
+        },
+        {
+          "id": 7,
+          "type": "tv_masthead",
+          "profile": "TV",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/xwIpzf6rBN/image/dfbbdbf6cd2278be8a01.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 4,
+          "name": "International",
+          "displayName": "International",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 98,
+      "contentId": "KSxbWu9LIN",
+      "title": "Housefull 5",
+      "tagline": "",
+      "description": "Housefull 5 is an upcoming Indian comedy film co-written and directed by Tarun Mansukhani and produced by Sajid Nadiadwala, Warda Nadiadwala and Firuzi Khan under production banner, Nadiadwala Grandson Entertainment. It marks the fifth installment of the Housefull franchise.",
+      "OverView": "",
+      "duration": 76,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 3,
+        "name": "trailer",
+        "displayName": "Trailer"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "05-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/KSxbWu9LIN/image/c03acbf6b30fd6fc092f.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/KSxbWu9LIN/image/83fb829f0e65f92697f6.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 7,
+          "type": "tv_masthead",
+          "profile": "TV",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/KSxbWu9LIN/image/0fd7aae53140bfe9c0ce.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "id": 57,
+        "releasedDate": "0001-01-01",
+        "OttReleasedDate": "0001-01-01",
+        "tvReleasedDate": "0001-01-01",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 99,
+      "contentId": "BXjizQSPzS",
+      "title": "Raid 2",
+      "tagline": "",
+      "description": "Raid 2 is a 2025 Indian Hindi-language action thriller film directed by Raj Kumar Gupta. The film is a sequel to Raid and stars Ajay Devgn, Riteish Deshmukh and Vaani Kapoor. Set 7 years after the events of the first film, it follows the return of IRS officer Amay Patnaik, who tracks another white-collar crime.",
+      "OverView": "",
+      "duration": 154,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 1,
+        "name": "shorts",
+        "displayName": "Shorts"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "05-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/BXjizQSPzS/image/355e267d32b13cabc482.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/BXjizQSPzS/image/b3595d05d124727a3e79.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "Id": 7,
+          "name": "deepika-padukone",
+          "displayName": "Deepika Padukone",
+          "gender": "Female",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 100,
+      "contentId": "5k16zeVxKo",
+      "title": "Kesari Chapter 2",
+      "tagline": "",
+      "description": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh is a 2025 Indian Hindi-language historical courtroom drama film directed by Karan Singh Tyagi and produced by Dharma Productions, Leo Media Collective, and Cape of Good Films.",
+      "OverView": "",
+      "duration": 182,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 2,
+        "name": "episode",
+        "displayName": "Episode"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "05-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/5k16zeVxKo/image/77cad87b548ffe44f63f.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/5k16zeVxKo/image/737456fc9a07f6ada9ed.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 108,
+      "contentId": "ngj6KEtnKi",
+      "title": "The Bhootnii",
+      "tagline": "",
+      "description": "The Bhootani is a delightful blend of comedy, light horror, and heartfelt moments that makes it a complete family entertainer.",
+      "OverView": "",
+      "duration": 167,
+      "runtime": "167",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 1,
+        "name": "shorts",
+        "displayName": "Shorts"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "06-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/ngj6KEtnKi/image/e85e434a98b774228200.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/ngj6KEtnKi/image/a2a51f58d75eab7d4fb4.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 109,
+      "contentId": "9T82B0w8di",
+      "title": "Chhaava",
+      "tagline": "",
+      "description": "Chhaava ( transl. Lion cub) is a 2025 Indian Hindi-language historical action film based on the life of Sambhaji Maharaj,",
+      "OverView": "",
+      "duration": 202,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 1,
+        "name": "shorts",
+        "displayName": "Shorts"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "06-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/h_popular_shows/Chhava-Land2.jpeg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/h_popular_shows/Chhava-Port.jpeg",
+          "layoutType": ""
+        },
+        {
+          "id": 7,
+          "type": "tv_masthead",
+          "profile": "TV",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/9T82B0w8di/image/7204c55d5bfaacbc5964.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 111,
+      "contentId": "G5zd15hlyz",
+      "title": "Welcome to the Jungle",
+      "tagline": "",
+      "description": "Police officers Jay Bakshi and Sandhya have been given task to track down notorious criminal Raj Solanki. Things take an unexpected turn when JaY finds out that Raj plays a significant role in his life.",
+      "OverView": "",
+      "duration": 193,
+      "runtime": "",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 3,
+        "name": "trailer",
+        "displayName": "Trailer"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "06-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/G5zd15hlyz/image/9f070ed1979a19a6a4b1.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/G5zd15hlyz/image/ae1ccf4d547c4bfccbe7.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "Id": 7,
+          "name": "deepika-padukone",
+          "displayName": "Deepika Padukone",
+          "gender": "Female",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 114,
+      "contentId": "8vY45Yg95m",
+      "title": "Bhool Bhulaiyaa",
+      "tagline": "",
+      "description": "An NRI and his wife decide to stay in his ancestral home, paying no heed to the warnings about ghosts. Soon, inexplicable occurrences cause him to call a psychiatrist to help solve the mystery.",
+      "OverView": "",
+      "duration": 76,
+      "runtime": "76",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 1,
+        "name": "shorts",
+        "displayName": "Shorts"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "06-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/8vY45Yg95m/image/4d68485139410e9bee90.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/8vY45Yg95m/image/a99b11f741d7cb148148.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    },
+    {
+      "id": 116,
+      "contentId": "E6sRtMcUug",
+      "title": "Jawan",
+      "tagline": "",
+      "description": "A man is driven by a personal vendetta to rectify the wrongs in society, while keeping a promise made years ago. He comes up against a monstrous outlaw with no fear, who has caused extreme suffering to many.",
+      "OverView": "",
+      "duration": 180,
+      "runtime": "180",
+      "isFree": false,
+      "contentType": {
+        "id": 2,
+        "name": "vod",
+        "displayName": "Video"
+      },
+      "subContentType": {
+        "id": 1,
+        "name": "shorts",
+        "displayName": "Shorts"
+      },
+      "publishedType": {
+        "id": 0,
+        "name": ""
+      },
+      "publishedDate": "06-05-2025",
+      "language": {
+        "id": 4,
+        "name": "hindi",
+        "displayName": "Hindi"
+      },
+      "parentalRating": {
+        "name": "",
+        "shortName": "",
+        "tagline": "",
+        "description": "",
+        "warningTitle": "",
+        "isKid": false,
+        "image": {
+          "type": "",
+          "profile": "",
+          "imageLink": "",
+          "layoutType": ""
+        }
+      },
+      "rating": [
+        {
+          "providerName": "",
+          "providerDisplayName": "",
+          "rating": 0,
+          "ratingLimit": 0,
+          "type": ""
+        }
+      ],
+      "images": [
+        {
+          "id": 1,
+          "type": "landscape_16x9",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/E6sRtMcUug/image/7623705334437b53d090.jpg",
+          "layoutType": ""
+        },
+        {
+          "id": 2,
+          "type": "portrait_3x4",
+          "profile": "High",
+          "imageLink": "https://logix-content.s3.ap-south-1.amazonaws.com/content/actual/E6sRtMcUug/image/b16f171948ed8aeb6321.jpg",
+          "layoutType": ""
+        }
+      ],
+      "releaseStatus": {
+        "releasedDate": "",
+        "OttReleasedDate": "",
+        "tvReleasedDate": "",
+        "budget": "",
+        "revenue": ""
+      },
+      "genre": [
+        {
+          "id": 6,
+          "name": "Entertainment",
+          "displayName": "Entertainment",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "productionHouse": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "studio": {
+        "name": "",
+        "displayName": ""
+      },
+      "displayTags": [
+        {
+          "name": "",
+          "displayName": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "filterTags": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "deeplink": {
+        "name": "",
+        "link": ""
+      },
+      "partners": [
+        {
+          "name": "",
+          "displayName": "",
+          "description": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "customParameters": [
+        {
+          "name": "",
+          "key": "",
+          "value": ""
+        }
+      ],
+      "seriesMeta": {
+        "index": 0,
+        "popularity": 0,
+        "episodeNumber": 0,
+        "parentContentId": "",
+        "subParentContentId": ""
+      },
+      "preview": [
+        {
+          "type": "",
+          "mimetype": "",
+          "carouselType": "",
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          },
+          "videoURL": {
+            "type": "",
+            "profile": "",
+            "drm_enabled": false,
+            "licenceUrl": "",
+            "contentUrl": "",
+            "protocol": "",
+            "encryptionType": "",
+            "qualityBitrate": null
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "",
+          "displayName": "",
+          "gender": "",
+          "ordering": 0,
+          "popularity": 0,
+          "role": {
+            "name": "",
+            "displayName": "",
+            "image": {
+              "type": "",
+              "profile": "",
+              "imageLink": "",
+              "layoutType": ""
+            }
+          },
+          "image": {
+            "type": "",
+            "profile": "",
+            "imageLink": "",
+            "layoutType": ""
+          }
+        }
+      ],
+      "altmeta": [
+        {
+          "title": "",
+          "tagline": "",
+          "description": "",
+          "overview": "",
+          "language": ""
+        }
+      ],
+      "keyword": [
+        {
+          "name": "",
+          "displayName": ""
+        }
+      ],
+      "country": {
+        "displayName": "",
+        "name": "",
+        "imageLink": "",
+        "shortName": "",
+        "phoneCode": "",
+        "active": 0,
+        "timezone": ""
+      }
+    }
+  ]
+}

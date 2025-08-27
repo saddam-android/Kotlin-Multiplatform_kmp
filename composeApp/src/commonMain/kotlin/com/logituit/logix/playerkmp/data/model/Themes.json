@@ -1,0 +1,15 @@
+{
+  "themes": [
+    {
+      "name": "Green Color Theme",
+      "colors": {
+        "primary": "0x088",
+        "secondary": "0x78",
+        "background": "0x67",
+        "onPrimary": "",
+        "onSecondary": ""
+
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "type": "hls",
+      "profile": "Medium",
+      "drm_enabled": false,
+      "licenceUrl": "",
+      "contentUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/adv_dv_atmos/main.m3u8",
+      "protocol": "HLS",
+      "encryptionType": "Widewine",
+      "adInfo": {
+        "adUrl": "pubads.g.doubleclick.net/ gampad/ads?iu=/21775744923/",
+        "provider": "Google Sample AD",
+        "cuePoints": "10,12"
+      },
+      "qualityGroup": {
+        "name": "hd",
+        "displayName": "HD"
+      }
+    }
+  ],
+  "request_id": "http://LogixCms-1616970263.ap-south-1.elb.amazonaws.com:7001/content/v1/videourl/CEGdr6NNmx",
+  "status": "Success"
+}
