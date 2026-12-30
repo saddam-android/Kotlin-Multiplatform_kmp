@@ -45,7 +45,7 @@ import com.logituit.logix.playerkmp.util.Constants.UIConstants.SEARCH
 import com.logituit.logix.playerkmp.util.Constants.UIConstants.SEARCH_TEXTFEILD
 import com.logituit.logix.playerkmp.util.Constants.UIConstants.TOP_MENU
 import logixplayerkmp.composeapp.generated.resources.Res
-import logixplayerkmp.composeapp.generated.resources.app_logo
+import logixplayerkmp.composeapp.generated.resources.ic_logo_icon
 import logixplayerkmp.composeapp.generated.resources.ic_back
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
@@ -131,7 +131,7 @@ fun CustomToolbar(
 
                 SetImageUrlOrDefault(
                     imageUrl,
-                    Res.drawable.app_logo,
+                    Res.drawable.ic_logo_icon,
                     Modifier.padding(start = CarousalTrayTitleStartPadding).size(36.dp)
                 )
             }

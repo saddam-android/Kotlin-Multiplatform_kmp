@@ -21,7 +21,7 @@ import com.logituit.logix.playerkmp.ui.viewmodel.DeviceConfigurationUiState
 import com.logituit.logix.playerkmp.ui.viewmodel.MenuUiState
 import com.logituit.logix.playerkmp.ui.viewmodel.MenuViewModel
 import logixplayerkmp.composeapp.generated.resources.Res
-import logixplayerkmp.composeapp.generated.resources.ic_splash_logo
+import logixplayerkmp.composeapp.generated.resources.ic_logo_icon
 import org.jetbrains.compose.resources.painterResource
 import org.koin.compose.koinInject
 
@@ -81,7 +81,7 @@ fun SplashUI() {
     ) {
         Image(
             painter = painterResource(
-                Res.drawable.ic_splash_logo
+                Res.drawable.ic_logo_icon
             ),
             contentDescription = "App Logo",
             contentScale = ContentScale.Crop,
